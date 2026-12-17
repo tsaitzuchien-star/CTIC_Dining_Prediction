@@ -29,7 +29,7 @@
   },
   "suggest": {
     "door_weight": 0.25,
-    "fit_mae": 6.2,
+    "fit_mae": 6.5,
     "fit_days": 20,
     "note": "App 建議份數 = 第一版 ×(1−比重) + 進園推估 × 比重"
   },
@@ -60,8 +60,8 @@
     ],
     "calendar": "2026 政府行事曆、2027 政府行事曆"
   },
-  "updated": "2026-12-17 03:05",
-  "data_until": "2026-12-16",
+  "updated": "2026-12-17 21:49",
+  "data_until": "2026-12-17",
   "sources": {
     "trend": "ok",
     "order": "ok",
@@ -139,76 +139,76 @@
     },
     "last10": {
       "hist8": {
-        "mae": 8.9,
+        "mae": 10.0,
         "days": 10
       },
       "reg0820": {
-        "mae": 16.1,
-        "days": 10
+        "mae": 15.4,
+        "days": 9
       },
       "blend0820": {
-        "mae": 9.3,
-        "days": 10
+        "mae": 9.8,
+        "days": 9
       },
       "hist8_eve": {
-        "mae": 8.9,
+        "mae": 10.0,
         "days": 10
       },
       "door0920": {
-        "mae": 12.4,
+        "mae": 12.6,
         "days": 10
       },
       "suggest_half": {
-        "mae": 10.3,
+        "mae": 11.1,
         "days": 10
       },
       "suggest_auto": {
-        "mae": 9.2,
+        "mae": 10.3,
         "days": 10
       },
       "order": {
-        "mae": 8.0,
+        "mae": 9.5,
         "days": 10
       }
     },
     "last20": {
       "hist8": {
-        "mae": 6.8,
+        "mae": 7.0,
         "days": 20
       },
       "reg0820": {
-        "mae": 16.1,
-        "days": 20
+        "mae": 16.5,
+        "days": 19
       },
       "blend0820": {
         "mae": 7.5,
-        "days": 20
+        "days": 19
       },
       "hist8_eve": {
-        "mae": 6.8,
+        "mae": 7.0,
         "days": 20
       },
       "door0920": {
-        "mae": 11.2,
+        "mae": 11.7,
         "days": 20
       },
       "suggest_half": {
-        "mae": 7.7,
+        "mae": 8.1,
         "days": 20
       },
       "suggest_auto": {
-        "mae": 6.0,
+        "mae": 6.5,
         "days": 20
       },
       "order": {
-        "mae": 6.8,
+        "mae": 7.3,
         "days": 20
       }
     },
     "all": {
       "hist8": {
         "mae": 7.6,
-        "days": 133
+        "days": 134
       },
       "reg0820": {
         "mae": 13.8,
@@ -220,23 +220,23 @@
       },
       "hist8_eve": {
         "mae": 7.6,
-        "days": 133
+        "days": 134
       },
       "door0920": {
-        "mae": 10.4,
-        "days": 27
+        "mae": 10.5,
+        "days": 28
       },
       "suggest_half": {
-        "mae": 6.8,
-        "days": 27
+        "mae": 7.0,
+        "days": 28
       },
       "suggest_auto": {
-        "mae": 5.6,
-        "days": 27
+        "mae": 5.8,
+        "days": 28
       },
       "order": {
-        "mae": 7.7,
-        "days": 33
+        "mae": 7.9,
+        "days": 34
       }
     }
   },
@@ -247,15 +247,15 @@
       "avg_actual_minus_order": 1.8
     },
     "整塊": {
-      "days": 19,
-      "avg_missed": 0.5,
-      "avg_actual_minus_order": 1.2
+      "days": 20,
+      "avg_missed": 0.4,
+      "avg_actual_minus_order": 1.9
     },
     "reasons": {
       "（未填）": {
-        "days": 23,
-        "avg_add": -3.3,
-        "avg_actual_minus_order": 2.6
+        "days": 24,
+        "avg_add": -3.2,
+        "avg_actual_minus_order": 3.2
       },
       "其他": {
         "days": 1,
